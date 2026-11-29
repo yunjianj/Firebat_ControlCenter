@@ -1,5 +1,9 @@
 # Firebat GX 控制中心（Linux 移植）
 
+> **项目归档通知**：本项目已停止维护，建议关注并使用
+> [OpenRevo](https://github.com/faintonce/open-revo)。该项目计划支持 Linux，已有支持
+> Linux 的下游项目；使用前请查阅相关项目文档，确认系统及机型兼容性。
+
 对火影（Firebat）GX 随机附带的 Windows UWP「控制中心」做逆向，并在 Linux 上重建
 等效能力：性能模式切换、显卡输出（MUX）切换、键盘背光与 EC 调试。
 
